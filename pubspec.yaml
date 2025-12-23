@@ -1,0 +1,31 @@
+name: notes
+description: Notes taking app using SharedPreferences
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  intl: ^0.20.2
+  shared_preferences: ^2.2.2
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: ZillaSlab
+      fonts:
+        - asset: fonts/ZillaSlab-Regular.ttf
+        - asset: fonts/ZillaSlab-Italic.ttf
+          style: italic
+        - asset: fonts/ZillaSlab-Bold.ttf
+          weight: 700
